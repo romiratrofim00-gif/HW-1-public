@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Portofoliu Trofim</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <h1>Portofoliu Web Design</h1>
+    <p>Trofim Romira - Facultatea de Informatică</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Acasă</a></li>
+      <li><a href="about.html">Despre mine</a></li>
+      <li><a href="cv.html">Situație Academică (Date)</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+    <h2>Formular de Contact</h2>
+    
+    <section>
+      <form method="post" action="#" aria-label="Contact form">
+        
+        <fieldset>
+          <legend>Detaliile tale</legend>
+          
+          <div class="form-group">
+            <label for="name">Nume complet (obligatoriu)</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Email (obligatoriu)</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Telefon (opțional)</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Mesajul tău</legend>
+          
+          <div class="form-group">
+            <label for="subject">Subiect (obligatoriu)</label>
+            <input type="text" id="subject" name="subject" required aria-describedby="subject-hint">
+            <p id="subject-hint" class="form-hint" style="font-size: 0.9em; color: #555;">ex. Lab 2, orar, notare</p>
+          </div>
+          
+          <div class="form-group">
+            <label for="msg">Mesaj (obligatoriu)</label>
+            <textarea id="msg" name="message" rows="5" required></textarea>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Cum ai aflat de noi?</legend>
+          
+          <div>
+            <input type="radio" id="hear-course" name="hear" value="course" required>
+            <label for="hear-course">Curs / Universitate</label>
+          </div>
+          
+          <div>
+            <input type="radio" id="hear-search" name="hear" value="search">
+            <label for="hear-search">Căutare / Web</label>
+          </div>
+          
+          <div>
+            <input type="radio" id="hear-other" name="hear" value="other">
+            <label for="hear-other">Altele</label>
+          </div>
+        </fieldset>
+
+        <div class="form-group" style="margin-top: 15px;">
+          <button type="submit">Trimite mesajul</button>
+        </div>
+      </form>
+    </section>
+
+  
+      
+  </main>
+
+  <footer>
+    <p>Trofim Romira &middot; Web Design &middot; Semestrul 2</p>
+  </footer>
+
+</body>
+</html>
